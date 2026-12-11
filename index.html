@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <title>Validação de Idade e Autorização - Operadores JS</title>
+  <!-- Ligação ao ficheiro CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="caixa">
+    <h2>Validação de Idade (15–18) e Autorização</h2>
+
+    <!-- Campo para introduzir a idade -->
+    <label for="idade">Idade:</label>
+    <input type="number" id="idade" value="16">
+
+    <!-- Seleção do valor booleano de autorização -->
+    <label for="autorizacao">Autorização:</label>
+    <select id="autorizacao">
+      <option value="true">true</option>
+      <option value="false">false</option>
+    </select>
+
+    <!-- Botão que corre a validação em JavaScript -->
+    <button id="btnValidar">Verificar</button>
+
+    <!-- Resultados apresentados na página -->
+    <p id="resultado"></p>
+  </div>
+
+  <!-- Ligação ao ficheiro JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
